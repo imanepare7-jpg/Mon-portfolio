@@ -317,11 +317,11 @@ section{
     transform: scaleX(0);
     transform-origin: left;
 }
-.progress-line.html span { width: 90%; }
-.progress-line.css span { width: 60%; }
-.progress-line.Javascript span { width: 85%; }
+.progress-line.html span { width: 50%; }
+.progress-line.css span { width: 50%; }
+.progress-line.Javascript span { width: 45%; }
 .progress-line.Python span { width: 50%; }
-.progress-line.Java span { width: 75%; }
+.progress-line.Java span { width: 35%; }
 .progress-line span::after {
     position: absolute;
     padding: 2px 8px;
@@ -334,12 +334,11 @@ section{
     animation: showText 0.5s 1.5s linear forwards;
     opacity: 0;
 }
-.progress-line.html span::after { content: "90%"; }
-.progress-line.css span::after { content: "60%"; }
-.progress-line.Javascript span::after { content: "85%"; }
+.progress-line.html span::after { content: "50%"; }
+.progress-line.css span::after { content: "50%"; }
+.progress-line.Javascript span::after { content: "45%"; }
 .progress-line.Python span::after { content: "50%"; }
-.progress-line.Java span::after { content: "75%"; }
-
+.progress-line.Java span::after { content: "35%"; }
 .progress-line span::before {
     content: "";
     position: absolute;
